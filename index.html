@@ -1,0 +1,214 @@
+<!DOCTYPE HTML>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Экспресс курс по английскому</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ШАПКА (HEADER) -->
+<header class="header">
+  <div class="container header__inner">
+    <div class="logo">
+      <div class="logo__title">Черчилль</div>
+      <div class="logo__subtitle">Онлайн-школа английского языка</div>
+    </div>
+    <nav class="nav">
+      <ul class="nav__list">
+        <li><a href="#">Главная</a></li>
+        <li><a href="#">Программа</a></li>
+        <li><a href="#">Ведущий</a></li>
+        <li><a href="#">Ответы на частые вопросы</a></li>
+      </ul>
+    </nav>
+    <a href="#" class="btn btn--yellow">Связаться</a>
+    <button class="burger" aria-label="Меню">☰</button>
+  </div>
+</header>
+
+<!-- ГЛАВНЫЙ ЭКРАН (HERO) -->
+<section class="hero">
+  <div class="container hero__grid">
+    <!-- Левая колонка -->
+    <div class="hero__left">
+      <div class="hero__badge">Онлайн</div>
+      <h1 class="hero__title">
+        Экспресс-погружение в английский<br>14-16 мая
+      </h1>
+      <div class="hero__buttons">
+        <a href="#" class="btn btn--yellow">Оставить заявку</a>
+        <a href="#" class="btn btn--outline">Подробнее</a>
+      </div>
+    </div>
+
+    <!-- Правая колонка (две карточки) -->
+    <div class="hero__right">
+    <div class="hero__card hero__card--book">
+      <img src="books.jpg" alt="Учебник английского" class="hero__card-img">
+    </div>
+      <div class="hero__card hero__card--tags">
+        <div class="tags-cloud tags-cloud--chaotic">
+          <span class="tag" style="transform: rotate(-3deg);">3-дневный интенсив</span>
+          <span class="tag" style="transform: rotate(4deg);">Саморазвитие</span>
+          <span class="tag" style="transform: rotate(-2deg);">Практика</span>
+          <span class="tag" style="transform: rotate(5deg);">Английский язык</span>
+          <span class="tag" style="transform: rotate(-4deg);">Скидки</span>
+          <span class="tag" style="transform: rotate(3deg);">Путешествия</span>
+          <span class="tag" style="transform: rotate(-5deg);">Подарки</span>
+          <span class="tag" style="transform: rotate(2deg);">Розыгрыш</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Иллюстрации (абсолютно позиционированы) -->
+  <div class="hero__illustrations">
+    <img src="big-ben.png" alt="Big Ben" class="hero__img-bigben">
+  </div>
+</section>
+
+<!-- БЛОК "ЕСЛИ ВЫ:" (горизонтальный слайдер) -->
+<section class="problems">
+  <div class="container">
+    <div class="problems__header">
+      <h2 class="problems__title">Если вы:</h2>
+      <div class="slider-controls">
+        <button class="slider-btn slider-prev" aria-label="Назад">←</button>
+        <button class="slider-btn slider-next" aria-label="Вперёд">→</button>
+      </div>
+    </div>
+    <div class="slider-wrapper">
+      <div class="slider-track" id="problemsSlider">
+        <div class="card">
+          <div class="card__icon">🤔</div>
+          <div class="card__illustration"></div>
+          <p class="card__text">Не знаете, с чего начать</p>
+        </div>
+        <div class="card">
+          <div class="card__icon">📅</div>
+          <div class="card__illustration"></div>
+          <p class="card__text">Учили язык, но бросили, и теперь непонятно, как вернуться в стабильный график</p>
+        </div>
+        <div class="card">
+          <div class="card__icon">⏰</div>
+          <div class="card__illustration"></div>
+          <p class="card__text">Вам сложно найти даже 20 минут в день на изучение языка</p>
+        </div>
+        <div class="card">
+          <div class="card__icon">👵</div>
+          <div class="card__illustration"></div>
+          <p class="card__text">Кажется, что учить английский язык уже поздно</p>
+        </div>
+        <div class="card">
+          <div class="card__icon">✅</div>
+          <div class="card__illustration"></div>
+          <p class="card__text">Хотите узнать свой уровень</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- БЛОК "НО ПРИ ЭТОМ В ГЛУБИНЕ ДУШИ ВЫ ХОТИТЕ:" -->
+<section class="desires">
+  <div class="container">
+    <div class="desires__header">
+      <h2 class="desires__title">Но при этом в глубине души вы хотите:</h2>
+      <div class="slider-controls-desires">
+        <button class="slider-btn-desires slider-prev-desires" aria-label="Назад">←</button>
+        <button class="slider-btn-desires slider-next-desires" aria-label="Вперёд">→</button>
+      </div>
+    </div>
+    <div class="slider-wrapper-desires">
+      <div class="slider-track-desires">
+        <div class="card card--desire">
+          <div class="card__icon">✈️</div>
+          <p class="card__text">Свободно говорить на английском в путешествиях</p>
+        </div>
+        <div class="card card--desire">
+          <div class="card__icon">💛</div>
+          <p class="card__text">Общаться с родственниками за границей</p>
+        </div>
+        <div class="card card--desire">
+          <div class="card__icon">📚</div>
+          <p class="card__text">Читать профессиональную литературу на английском и общаться с коллегами по всему миру</p>
+        </div>
+        <div class="card card--desire">
+          <div class="card__icon">👧</div>
+          <p class="card__text">В любой момент суметь помочь своим детям в изучении языка</p>
+        </div>
+        <div class="card card--desire">
+          <div class="card__icon">💪</div>
+          <p class="card__text">Преодолеть языковой барьер и чувствовать себя уверенно</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+</section>
+<section class="days">
+  <div class="container">
+    <div class="days-grid">
+      <!-- День 1 -->
+      <div class="day-card">
+        <div class="day-number">День 1</div>
+        <h3>Правильное произношение</h3>
+        <ul>
+          <li>Отработаем самые важные звуки в английском</li>
+          <li>Начнете говорить так, чтобы вас понимали иностранцы</li>
+          <li>Исправим основные ошибки русскоговорящих на английском</li>
+          <li class="bold">Будем много практиковаться!</li>
+        </ul>
+      </div>
+      <!-- День 2 -->
+      <div class="day-card">
+        <div class="day-number">День 2</div>
+        <h3>Мнемотехники изучения слов</h3>
+        <ul>
+          <li>Прямо в эфире научимся мнемотехнике быстрого запоминания слов и отработаем её на примерах</li>
+          <li>Вам больше не придется учить по 5 слов в день, которые забудутся через неделю</li>
+          <li>Пользуясь этой мнемотехникой, вы сможете запоминать более 100 новых английских слов в день</li>
+        </ul>
+      </div>
+      <!-- День 3 -->
+      <div class="day-card">
+        <div class="day-number">День 3</div>
+        <h3>Важные советы, как быстро заговорить</h3>
+        <ul>
+          <li>Самый долгожданный день, на котором я раскрою все лайфхаки в английском за свои 17 лет практики обучения</li>
+          <li>Вы составите для себя план экстра-эффективного изучения языка</li>
+          <li>Поймете, каких ошибок в изучении стоит избегать</li>
+          <li class="bold">🎁 Большой розыгрыш подарков от школы «Черчилль»: мини-курсы, скидки на основное обучение и подарочные наборы</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="cta-section">
+  <div class="cta-container">
+    <div class="white-form-card">
+      <div class="form-header">
+        <h2>3 дня полноценного погружения в английский</h2>
+        <div class="price-ticket">...</div>
+      </div>
+      <form class="callback-form">
+        <div class="form-field">
+          <img src="user-icon.png" alt="">
+          <input type="text" placeholder="Ваше имя">
+        </div>
+        <!-- поля телефон, email -->
+        <button class="btn-submit">Оставить заявку</button>
+      </form>
+      <div class="privacy">Нажимая на кнопку ...</div>
+    </div>
+    <img src="flag-uk.png" alt="" class="side-img left">
+    <img src="big-ben.png" alt="" class="side-img right">
+  </div>
+</section>
+
+
+<script src="slider.js"></script>
+</body>
+</html>
+
